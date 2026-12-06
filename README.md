@@ -5,27 +5,7 @@ It draws colored bars, per-core sparklines, and an ASCII chart of the frequency 
 
 The script is one Python file. It uses only the Python standard library.
 
-```
- Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz
- driver intel_pstate  governor powersave  epp balance_performance  turbo on  range 0.40-4.00 GHz
- avg 1.50 GHz  min 1.50  max 1.50  peak 1.70  load 78%  every 0.25s  20:05:07   q quit  +/- interval
-
- cpu0 1.50 GHz ████████████▏░░░░░░░░░░░░░░░░░░░░░░░░░░░  72%      ▃▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂
- cpu1 1.50 GHz ████████████▏░░░░░░░░░░░░░░░░░░░░░░░░░░░  67%      ▃▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂
- ...
-
- avg ██   max core •   last 5s, GHz
-  4.0 ┤
-      │
-  3.2 ┤
-      │
-  2.5 ┤
-      │                                    ▂▂ ▂▂▆▆▂▆▆▂▆▂▂▂▂▂▂
-  1.7 ┤                                    ██▆███████████████▆▆
-      │                                    ████████████████████
-  1.0 ┤                                    ████████████████████
-      └──────────────────────────────────────────────────── now
-```
+![cpufreq-monitor in a terminal](screenshot.png)
 
 ## Features
 
